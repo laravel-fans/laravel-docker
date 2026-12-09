@@ -1076,16 +1076,16 @@
         },
         {
             "name": "laravel/framework",
-            "version": "v12.75.0",
+            "version": "v12.76.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/framework.git",
-                "reference": "d47be8ad1a5204817400ac09b855f618057d38ce"
+                "reference": "4748faaab8c2be9ae1b01bfa79937aa497fd8b33"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/framework/zipball/d47be8ad1a5204817400ac09b855f618057d38ce",
-                "reference": "d47be8ad1a5204817400ac09b855f618057d38ce",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/4748faaab8c2be9ae1b01bfa79937aa497fd8b33",
+                "reference": "4748faaab8c2be9ae1b01bfa79937aa497fd8b33",
                 "shasum": ""
             },
             "require": {
@@ -1294,21 +1294,21 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-01T17:11:55+00:00",
-            "published-time": "2026-12-01T17:12:06+00:00"
+            "time": "2026-12-08T15:36:07+00:00",
+            "published-time": "2026-12-08T15:38:00+00:00"
         },
         {
             "name": "laravel/prompts",
-            "version": "v0.3.28",
+            "version": "v0.3.29",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/prompts.git",
-                "reference": "72247703c4d4ac1d6122955c90433aa9429bd236"
+                "reference": "2620e1a43526a13e9e22a55fc5d3a681718e9ff2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/prompts/zipball/72247703c4d4ac1d6122955c90433aa9429bd236",
-                "reference": "72247703c4d4ac1d6122955c90433aa9429bd236",
+                "url": "https://api.github.com/repos/laravel/prompts/zipball/2620e1a43526a13e9e22a55fc5d3a681718e9ff2",
+                "reference": "2620e1a43526a13e9e22a55fc5d3a681718e9ff2",
                 "shasum": ""
             },
             "require": {
@@ -1351,10 +1351,10 @@
             ],
             "description": "Add beautiful and user-friendly forms to your command-line applications.",
             "support": {
-                "source": "https://github.com/laravel/prompts/tree/v0.3.28"
+                "source": "https://github.com/laravel/prompts/tree/v0.3.29"
             },
-            "time": "2026-11-23T14:41:10+00:00",
-            "published-time": "2026-11-24T16:27:03+00:00"
+            "time": "2026-12-07T15:51:45+00:00",
+            "published-time": "2026-12-08T16:31:50+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -6582,16 +6582,16 @@
         },
         {
             "name": "laravel/sail",
-            "version": "v1.71.0",
+            "version": "v1.72.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/sail.git",
-                "reference": "6b56b4f316d1e8048fac6840819b49eaef00cda1"
+                "reference": "d54969d15214053fa2286f59eeb4921da1257ecf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/sail/zipball/6b56b4f316d1e8048fac6840819b49eaef00cda1",
-                "reference": "6b56b4f316d1e8048fac6840819b49eaef00cda1",
+                "url": "https://api.github.com/repos/laravel/sail/zipball/d54969d15214053fa2286f59eeb4921da1257ecf",
+                "reference": "d54969d15214053fa2286f59eeb4921da1257ecf",
                 "shasum": ""
             },
             "require": {
@@ -6641,8 +6641,8 @@
                 "issues": "https://github.com/laravel/sail/issues",
                 "source": "https://github.com/laravel/sail"
             },
-            "time": "2026-11-11T14:19:59+00:00",
-            "published-time": "2026-11-17T15:19:48+00:00"
+            "time": "2026-12-07T15:36:17+00:00",
+            "published-time": "2026-12-08T16:32:54+00:00"
         },
         {
             "name": "mockery/mockery",
