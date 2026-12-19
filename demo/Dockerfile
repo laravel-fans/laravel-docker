@@ -27,7 +27,8 @@ RUN cp /usr/local/etc/php/php.ini-production /usr/local/etc/php/php.ini \
     && pecl clear-cache \
     && docker-php-ext-configure gd --with-freetype --with-jpeg --with-webp --with-xpm \
     && docker-php-ext-install gd intl pdo_mysql pdo_pgsql zip \
-    && docker-php-ext-enable opcache redis zstd
+    && docker-php-ext-enable redis zstd \
+    && if php -r 'exit(PHP_VERSION_ID < 80500 ? 0 : 1);'; then docker-php-ext-enable opcache; fi
 
 COPY composer.json composer.lock ./
 RUN composer install --no-autoloader --no-scripts --no-dev
