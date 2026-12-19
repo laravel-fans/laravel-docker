@@ -6467,12 +6467,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel-fans/laravel-docker.git",
-                "reference": "9461f1997b8045d4d16d903535f5ac69a9425765"
+                "reference": "0673e5c668f6d310b8cfc3a7bcce2bfe00a7f50f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel-fans/laravel-docker/zipball/9461f1997b8045d4d16d903535f5ac69a9425765",
-                "reference": "9461f1997b8045d4d16d903535f5ac69a9425765",
+                "url": "https://api.github.com/repos/laravel-fans/laravel-docker/zipball/0673e5c668f6d310b8cfc3a7bcce2bfe00a7f50f",
+                "reference": "0673e5c668f6d310b8cfc3a7bcce2bfe00a7f50f",
                 "shasum": ""
             },
             "require": {
@@ -6512,8 +6512,8 @@
                 "issues": "https://github.com/laravel-fans/laravel-docker/issues",
                 "source": "https://github.com/laravel-fans/laravel-docker/tree/main"
             },
-            "time": "2026-10-25T04:34:33+00:00",
-            "published-time": "2026-10-25T04:34:43+00:00"
+            "time": "2026-12-19T02:40:07+00:00",
+            "published-time": "2026-12-19T02:40:17+00:00"
         },
         {
             "name": "laravel/agent-detector",
